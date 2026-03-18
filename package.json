@@ -1,0 +1,25 @@
+{
+  "name": "strayly",
+  "version": "1.0.0",
+  "description": "Community Rescue Platform for Stray Dogs",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon backend/server.js",
+    "client": "cd frontend && npm run dev",
+    "start": "node backend/server.js",
+    "test": "node test-api.js"
+  },
+  "keywords": ["stray", "dogs", "rescue", "community"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.2"
+  }
+}

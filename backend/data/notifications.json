@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "userId": 101,
+    "postId": 2,
+    "message": "A dog needs help within 10 km: Test Post - Injured Dog",
+    "read": false,
+    "createdAt": "2026-01-04T16:46:17.794Z"
+  },
+  {
+    "id": 2,
+    "userId": 102,
+    "postId": 2,
+    "message": "A dog needs help within 10 km: Test Post - Injured Dog",
+    "read": false,
+    "createdAt": "2026-01-04T16:46:17.794Z"
+  },
+  {
+    "id": 3,
+    "userId": 101,
+    "postId": 3,
+    "message": "A dog needs help within 10 km: Test Post - Injured Dog",
+    "read": false,
+    "createdAt": "2026-01-04T16:53:59.639Z"
+  },
+  {
+    "id": 4,
+    "userId": 102,
+    "postId": 3,
+    "message": "A dog needs help within 10 km: Test Post - Injured Dog",
+    "read": false,
+    "createdAt": "2026-01-04T16:53:59.639Z"
+  },
+  {
+    "id": 5,
+    "userId": 101,
+    "postId": 4,
+    "message": "A dog needs help within 10 km: Test Post - Injured Dog",
+    "read": false,
+    "createdAt": "2026-01-04T17:13:50.879Z"
+  },
+  {
+    "id": 6,
+    "userId": 102,
+    "postId": 4,
+    "message": "A dog needs help within 10 km: Test Post - Injured Dog",
+    "read": false,
+    "createdAt": "2026-01-04T17:13:50.879Z"
+  }
+]

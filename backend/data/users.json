@@ -1,0 +1,23 @@
+[
+  {
+    "id": 101,
+    "name": "Aisha",
+    "phone": "8888888888",
+    "alertsEnabled": true,
+    "location": {
+      "lat": 19.0745,
+      "lng": 72.879
+    }
+  },
+  {
+    "id": 102,
+    "name": "Rahul",
+    "phone": "9999999999",
+    "alertsEnabled": true,
+    "location": {
+      "lat": 19.076,
+      "lng": 72.8777
+    }
+  }
+]
+

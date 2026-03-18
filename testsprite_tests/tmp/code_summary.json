@@ -1,0 +1,119 @@
+{
+  "project_name": "Strayly",
+  "description": "Community Rescue Platform for Stray Dogs - A community-driven platform that connects people who spot stray dogs needing help with nearby volunteers",
+  "tech_stack": {
+    "backend": {
+      "framework": "Node.js + Express.js",
+      "language": "JavaScript",
+      "storage": "Local JSON files (file-based persistence)",
+      "file_upload": "multer",
+      "port": 3001
+    },
+    "frontend": {
+      "framework": "React.js",
+      "language": "JavaScript (JSX)",
+      "styling": "Tailwind CSS",
+      "build_tool": "Vite",
+      "routing": "React Router",
+      "port": 3000
+    }
+  },
+  "architecture": {
+    "type": "Full-stack MVP",
+    "storage_type": "File-based (JSON)",
+    "authentication": "None (Phase-1 MVP - name + phone input only)",
+    "database": "None (local JSON files)"
+  },
+  "main_features": [
+    "Post help requests for stray dogs (photo + description + location)",
+    "Automatic notification system for users within 10km radius using Haversine formula",
+    "Volunteer acceptance system",
+    "Progress tracking with updates",
+    "Status management (open/in_progress/resolved)",
+    "Filtering by status, urgency, and help type"
+  ],
+  "api_endpoints": {
+    "posts": {
+      "POST /posts": "Create a new help request (supports JSON and multipart/form-data)",
+      "GET /posts": "Get all posts (supports query params: status, urgency, helpType)",
+      "GET /posts/:id": "Get single post by ID",
+      "POST /posts/:id/accept": "Accept a help request",
+      "POST /posts/:id/updates": "Add progress update",
+      "PATCH /posts/:id/status": "Update post status (open, in_progress, resolved)"
+    },
+    "notifications": {
+      "GET /notifications/:userId": "Get notifications for a user"
+    },
+    "health": {
+      "GET /health": "Health check endpoint"
+    }
+  },
+  "data_models": {
+    "posts": {
+      "id": "number",
+      "title": "string",
+      "description": "string",
+      "helpType": "string (medical|rescue|shelter|food|other)",
+      "urgency": "string (low|medium|high)",
+      "photoUrl": "string|null",
+      "location": {
+        "address": "string",
+        "lat": "number",
+        "lng": "number"
+      },
+      "status": "string (open|in_progress|resolved)",
+      "createdBy": {
+        "name": "string",
+        "phone": "string"
+      },
+      "acceptedBy": "object|null",
+      "updates": "array",
+      "createdAt": "string (ISO date)"
+    },
+    "users": {
+      "id": "number",
+      "name": "string",
+      "phone": "string",
+      "alertsEnabled": "boolean",
+      "location": {
+        "lat": "number",
+        "lng": "number"
+      }
+    },
+    "notifications": {
+      "id": "number",
+      "userId": "number",
+      "postId": "number",
+      "message": "string",
+      "read": "boolean",
+      "createdAt": "string (ISO date)"
+    }
+  },
+  "geo_features": {
+    "distance_calculation": "Haversine formula",
+    "notification_radius": "10 km",
+    "automatic_notifications": "When a post is created, all users within 10km with alertsEnabled=true receive notifications"
+  },
+  "project_structure": {
+    "backend": [
+      "server.js - Express server setup",
+      "routes/ - API route definitions",
+      "controllers/ - Business logic handlers",
+      "utils/ - Utility functions (fileHandler, geoUtils)",
+      "data/ - JSON data files (posts.json, users.json, notifications.json)"
+    ],
+    "frontend": [
+      "src/pages/ - React page components",
+      "src/components/ - Reusable React components",
+      "src/api/ - API client for backend communication"
+    ]
+  },
+  "testing_requirements": {
+    "testable_via_testsprite": true,
+    "api_format": "RESTful JSON APIs",
+    "response_format": "JSON",
+    "status_codes": "Standard HTTP status codes",
+    "deterministic": "File-based storage for deterministic testing"
+  }
+}
+

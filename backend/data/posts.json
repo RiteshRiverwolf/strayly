@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "broken leg",
+    "description": "i am going to college and on my way, i saw a puppy ran by a car, he needs medical help and bandage,  i am already late for my college else i would do it myself, anyone see this please urgently help the puppy in need",
+    "helpType": "medical",
+    "urgency": "high",
+    "photoUrl": null,
+    "location": {
+      "address": "vipul world, near water tank park",
+      "lat": -2,
+      "lng": 433
+    },
+    "status": "resolved",
+    "createdBy": {
+      "name": "Ritesh Prakash",
+      "phone": "9910495145"
+    },
+    "acceptedBy": {
+      "name": "devesh",
+      "phone": "29292929"
+    },
+    "updates": [
+      {
+        "message": "i have done the help and the puppy will be okay in not more than 3 days",
+        "createdAt": "2026-01-04T16:03:17.608Z"
+      },
+      {
+        "message": "done",
+        "createdAt": "2026-01-04T16:03:29.600Z"
+      }
+    ],
+    "createdAt": "2026-01-04T16:02:11.145Z"
+  },
+  {
+    "id": 2,
+    "title": "Test Post - Injured Dog",
+    "description": "Test description for API testing",
+    "helpType": "medical",
+    "urgency": "high",
+    "photoUrl": null,
+    "location": {
+      "address": "Test Location",
+      "lat": 19.076,
+      "lng": 72.8777
+    },
+    "status": "resolved",
+    "createdBy": {
+      "name": "Test User",
+      "phone": "1234567890"
+    },
+    "acceptedBy": {
+      "name": "Volunteer Test",
+      "phone": "9876543210"
+    },
+    "updates": [
+      {
+        "message": "Test update message",
+        "createdAt": "2026-01-04T16:46:17.957Z"
+      }
+    ],
+    "createdAt": "2026-01-04T16:46:17.790Z"
+  },
+  {
+    "id": 3,
+    "title": "Test Post - Injured Dog",
+    "description": "Test description for API testing",
+    "helpType": "medical",
+    "urgency": "high",
+    "photoUrl": null,
+    "location": {
+      "address": "Test Location",
+      "lat": 19.076,
+      "lng": 72.8777
+    },
+    "status": "resolved",
+    "createdBy": {
+      "name": "Test User",
+      "phone": "1234567890"
+    },
+    "acceptedBy": {
+      "name": "Volunteer Test",
+      "phone": "9876543210"
+    },
+    "updates": [
+      {
+        "message": "Test update message",
+        "createdAt": "2026-01-04T16:53:59.706Z"
+      }
+    ],
+    "createdAt": "2026-01-04T16:53:59.635Z"
+  },
+  {
+    "id": 4,
+    "title": "Test Post - Injured Dog",
+    "description": "Test description for API testing",
+    "helpType": "medical",
+    "urgency": "high",
+    "photoUrl": null,
+    "location": {
+      "address": "Test Location",
+      "lat": 19.076,
+      "lng": 72.8777
+    },
+    "status": "resolved",
+    "createdBy": {
+      "name": "Test User",
+      "phone": "1234567890"
+    },
+    "acceptedBy": {
+      "name": "Volunteer Test",
+      "phone": "9876543210"
+    },
+    "updates": [
+      {
+        "message": "Test update message",
+        "createdAt": "2026-01-04T17:13:51.075Z"
+      }
+    ],
+    "createdAt": "2026-01-04T17:13:50.859Z"
+  }
+]
